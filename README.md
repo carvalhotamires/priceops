@@ -149,5 +149,5 @@ O repositório conta com automação completa via **GitHub Actions** em `.github
   - **Job Frontend**: Configura Node.js 20, executa validação estática de código com Oxlint (`npm run lint`) e valida o build de produção (`npm run build`).
 - **Análise SonarQube Cloud (`sonar.yml`)**:
   - Executa checkout com `fetch-depth: 0`.
-  - Configura JDK 17 e executa o `verify` com geração de relatório de cobertura **JaCoCo**.
+  - Configura JDK 21 (exigência do scanner do SonarCloud) e executa o `verify` com geração de relatório de cobertura **JaCoCo**.
   - Envia a análise ao **SonarCloud** vinculada ao segredo `SONAR_TOKEN`.

@@ -29,11 +29,11 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Configurar JDK 17 (Eclipse Temurin)
+      - name: Configurar JDK 21 (Eclipse Temurin)
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: '21'
           cache: maven
 
       - name: Instalar Fontconfig e Fontes TrueType (Headless PDFBox)
